@@ -2,8 +2,7 @@
 
 import { useEffect, useState } from "react";
 
-const API = process.env.NEXT_PUBLIC_API_URL || "http://localhost:8080";
-
+const API = "https://controle-gastos-api-tygm.onrender.com"
 function mesAtual() {
   return new Date().toISOString().slice(0, 7);
 }
